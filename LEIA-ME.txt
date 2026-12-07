@@ -1,0 +1,4 @@
+APP FLUTTER DO ARMARIO CONSCIENTE
+=================================
+Esta pasta so tem os ficheiros do projeto (pubspec.yaml, lib, test e o AndroidManifest).
+Para criar o projeto Flutter e copiar estes ficheiros, ve os passos na conversa.
