@@ -1,0 +1,4 @@
+node_modules/
+armario.db
+uploads/*
+!uploads/.gitkeep
